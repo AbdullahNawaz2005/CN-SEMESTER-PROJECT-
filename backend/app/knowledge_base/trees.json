@@ -1,0 +1,295 @@
+{
+  "version": "1.0.0",
+  "data": {
+    "wifi_connection": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Is WiFi enabled on your device?",
+          "branches": {
+            "no": "wifi_connection_0",
+            "yes": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Can you see your network name?",
+          "branches": {
+            "no": "wifi_connection_1",
+            "yes": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Does the device report an incorrect password?",
+          "branches": {
+            "yes": "wifi_connection_2",
+            "no": "wifi_connection_unknown",
+            "unsure": "wifi_connection_unknown"
+          }
+        }
+      }
+    },
+    "wifi_no_internet": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Can other devices access the internet on this WiFi?",
+          "branches": {
+            "yes": "wifi_no_internet_0",
+            "no": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Does the router show an internet service warning?",
+          "branches": {
+            "yes": "wifi_no_internet_1",
+            "no": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Does a sign in page appear when opening a browser?",
+          "branches": {
+            "yes": "wifi_no_internet_2",
+            "no": "wifi_no_internet_unknown",
+            "unsure": "wifi_no_internet_unknown"
+          }
+        }
+      }
+    },
+    "slow_internet": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Is a large download running?",
+          "branches": {
+            "yes": "slow_internet_0",
+            "no": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Does speed improve closer to the router?",
+          "branches": {
+            "yes": "slow_internet_1",
+            "no": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Are other devices also slow?",
+          "branches": {
+            "yes": "slow_internet_2",
+            "no": "slow_internet_unknown",
+            "unsure": "slow_internet_unknown"
+          }
+        }
+      }
+    },
+    "disconnections": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Do disconnections stop near the router?",
+          "branches": {
+            "yes": "disconnections_0",
+            "no": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Does the router restart when the connection drops?",
+          "branches": {
+            "yes": "disconnections_1",
+            "no": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Does only this device disconnect?",
+          "branches": {
+            "yes": "disconnections_2",
+            "no": "disconnections_unknown",
+            "unsure": "disconnections_unknown"
+          }
+        }
+      }
+    },
+    "dns": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Does the browser explicitly report a DNS error?",
+          "branches": {
+            "yes": "dns_0",
+            "no": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Do other devices show the same name lookup problem?",
+          "branches": {
+            "yes": "dns_1",
+            "no": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Does the problem affect only one domain?",
+          "branches": {
+            "yes": "dns_2",
+            "no": "dns_unknown",
+            "unsure": "dns_unknown"
+          }
+        }
+      }
+    },
+    "dhcp": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Does your device show an address beginning with 169.254?",
+          "branches": {
+            "yes": "dhcp_0",
+            "no": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Is automatic IP assignment disabled?",
+          "branches": {
+            "yes": "dhcp_1",
+            "no": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Does your device report an IP address conflict?",
+          "branches": {
+            "yes": "dhcp_2",
+            "no": "dhcp_unknown",
+            "unsure": "dhcp_unknown"
+          }
+        }
+      }
+    },
+    "gateway": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Is the default gateway field empty?",
+          "branches": {
+            "yes": "gateway_0",
+            "no": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Does the gateway differ from the value provided by your administrator?",
+          "branches": {
+            "yes": "gateway_1",
+            "no": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Do other devices on this network also lack internet access?",
+          "branches": {
+            "yes": "gateway_2",
+            "no": "gateway_unknown",
+            "unsure": "gateway_unknown"
+          }
+        }
+      }
+    },
+    "ethernet": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Does the device report that the cable is unplugged?",
+          "branches": {
+            "yes": "ethernet_0",
+            "no": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Is the Ethernet adapter disabled?",
+          "branches": {
+            "yes": "ethernet_1",
+            "no": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Does a different cable restore the connection?",
+          "branches": {
+            "yes": "ethernet_2",
+            "no": "ethernet_unknown",
+            "unsure": "ethernet_unknown"
+          }
+        }
+      }
+    },
+    "latency": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Does the issue occur during large transfers?",
+          "branches": {
+            "yes": "latency_0",
+            "no": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Does using Ethernet improve the issue?",
+          "branches": {
+            "yes": "latency_1",
+            "no": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Does the issue affect several destinations?",
+          "branches": {
+            "yes": "latency_2",
+            "no": "latency_unknown",
+            "unsure": "latency_unknown"
+          }
+        }
+      }
+    },
+    "unreachable": {
+      "start": "q0",
+      "nodes": {
+        "q0": {
+          "text": "Can you open other websites?",
+          "branches": {
+            "yes": "unreachable_0",
+            "no": "q1",
+            "unsure": "q1"
+          }
+        },
+        "q1": {
+          "text": "Does the browser report a proxy error?",
+          "branches": {
+            "yes": "unreachable_1",
+            "no": "q2",
+            "unsure": "q2"
+          }
+        },
+        "q2": {
+          "text": "Does the device show no network connection?",
+          "branches": {
+            "yes": "unreachable_2",
+            "no": "unreachable_unknown",
+            "unsure": "unreachable_unknown"
+          }
+        }
+      }
+    }
+  }
+}

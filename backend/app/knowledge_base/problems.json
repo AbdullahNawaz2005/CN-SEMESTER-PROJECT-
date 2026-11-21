@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "data": [
+    {
+      "id": "wifi_connection",
+      "name": "WiFi not connecting"
+    },
+    {
+      "id": "wifi_no_internet",
+      "name": "Connected to WiFi but no internet"
+    },
+    {
+      "id": "slow_internet",
+      "name": "Slow internet"
+    },
+    {
+      "id": "disconnections",
+      "name": "Frequent disconnections"
+    },
+    {
+      "id": "dns",
+      "name": "DNS resolution problems"
+    },
+    {
+      "id": "dhcp",
+      "name": "DHCP or IP address assignment issues"
+    },
+    {
+      "id": "gateway",
+      "name": "Incorrect default gateway"
+    },
+    {
+      "id": "ethernet",
+      "name": "Ethernet connection problems"
+    },
+    {
+      "id": "latency",
+      "name": "High latency or packet loss"
+    },
+    {
+      "id": "unreachable",
+      "name": "Website or server unreachable"
+    }
+  ]
+}

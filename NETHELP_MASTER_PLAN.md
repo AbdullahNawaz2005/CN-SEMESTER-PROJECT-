@@ -2,7 +2,7 @@
 
 **Project:** NETHELP — Interactive Network Troubleshooting Assistant  
 **Course:** Computer Networks (CN), NUST  
-**Team:** Abdullah Nawaz, Zain Ul Aabdeen, Shuja Ali Kazmi  
+**Team:** Abdullah Nawaz, Zain Ul Aabdeen, Syed Shujah Ali Kazmi  
 **Status:** Planning handoff, dated 14 November 2026  
 **Purpose:** Single source of truth for a fresh development chat and for implementation with Antigravity, Google Stitch MCP, and Codex.
 
@@ -135,7 +135,7 @@ At the **bottom of landing page footer**, tastefully and equally credit exactly:
 **Made by**  
 **Abdullah Nawaz**  
 **Zain Ul Aabdeen**  
-**Shuja Ali Kazmi**  
+**Syed Shujah Ali Kazmi**  
 **National University of Sciences & Technology (NUST)**
 
 No invented job titles. Credits are not a massive promotional section. Auth screens should **not** show meaningless additional footer slogans.

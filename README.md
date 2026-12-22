@@ -69,5 +69,5 @@ Continue as guest, select a network problem, answer questions, inspect the expla
 
 ## Team
 
-Abdullah Nawaz, Zain Ul Aabdeen, Shuja Ali Kazmi
+Abdullah Nawaz, Zain Ul Aabdeen, Syed Shujah Ali Kazmi
 National University of Sciences & Technology (NUST)

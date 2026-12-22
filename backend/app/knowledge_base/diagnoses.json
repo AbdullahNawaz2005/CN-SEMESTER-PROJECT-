@@ -1,0 +1,405 @@
+{
+  "version": "1.0.0",
+  "data": {
+    "wifi_connection_0": {
+      "diagnosis_id": "wifi_connection_0",
+      "name": "Wireless adapter disabled",
+      "explanation": "Wireless adapter disabled. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Enable WiFi and turn airplane mode off.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "wifi_connection_1": {
+      "diagnosis_id": "wifi_connection_1",
+      "name": "Network not visible",
+      "explanation": "Network not visible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Move closer and confirm the router is broadcasting its network name.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "wifi_connection_2": {
+      "diagnosis_id": "wifi_connection_2",
+      "name": "WiFi credentials may be incorrect",
+      "explanation": "WiFi credentials may be incorrect. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Verify the password with the network owner and reconnect.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "wifi_connection_unknown": {
+      "diagnosis_id": "wifi_connection_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    },
+    "wifi_no_internet_0": {
+      "diagnosis_id": "wifi_no_internet_0",
+      "name": "Device configuration may be responsible",
+      "explanation": "Device configuration may be responsible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Reconnect this device and review its automatic IP and DNS settings.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "wifi_no_internet_1": {
+      "diagnosis_id": "wifi_no_internet_1",
+      "name": "Upstream service may be unavailable",
+      "explanation": "Upstream service may be unavailable. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Check the router connection and contact the provider if its warning persists.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "wifi_no_internet_2": {
+      "diagnosis_id": "wifi_no_internet_2",
+      "name": "Captive portal access may be required",
+      "explanation": "Captive portal access may be required. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Complete the network owner approved sign in page.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "wifi_no_internet_unknown": {
+      "diagnosis_id": "wifi_no_internet_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    },
+    "slow_internet_0": {
+      "diagnosis_id": "slow_internet_0",
+      "name": "Local bandwidth contention may be responsible",
+      "explanation": "Local bandwidth contention may be responsible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Pause large transfers and compare browsing again.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "slow_internet_1": {
+      "diagnosis_id": "slow_internet_1",
+      "name": "Weak wireless coverage may be responsible",
+      "explanation": "Weak wireless coverage may be responsible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Use a location closer to the router or an Ethernet connection.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "slow_internet_2": {
+      "diagnosis_id": "slow_internet_2",
+      "name": "Shared network congestion may be responsible",
+      "explanation": "Shared network congestion may be responsible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Compare at a quieter time and contact the provider if the issue persists.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "slow_internet_unknown": {
+      "diagnosis_id": "slow_internet_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    },
+    "disconnections_0": {
+      "diagnosis_id": "disconnections_0",
+      "name": "Weak wireless coverage may be responsible",
+      "explanation": "Weak wireless coverage may be responsible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Move closer and remove physical obstructions where practical.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "disconnections_1": {
+      "diagnosis_id": "disconnections_1",
+      "name": "Router power or stability may be responsible",
+      "explanation": "Router power or stability may be responsible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Check its power connection and ventilation.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "disconnections_2": {
+      "diagnosis_id": "disconnections_2",
+      "name": "Device adapter configuration may be responsible",
+      "explanation": "Device adapter configuration may be responsible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Review power saving settings and install approved adapter updates.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "disconnections_unknown": {
+      "diagnosis_id": "disconnections_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    },
+    "dns_0": {
+      "diagnosis_id": "dns_0",
+      "name": "Name resolution failure is reported",
+      "explanation": "Name resolution failure is reported. This is a likely cause based on your reported answer, not a measured network result. DNS translates domain names to IP addresses.",
+      "steps": [
+        "Check the configured DNS server with your network administrator.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "dns_1": {
+      "diagnosis_id": "dns_1",
+      "name": "Shared DNS configuration may be responsible",
+      "explanation": "Shared DNS configuration may be responsible. This is a likely cause based on your reported answer, not a measured network result. DNS translates domain names to IP addresses.",
+      "steps": [
+        "Ask the administrator to review the network DNS service.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "dns_2": {
+      "diagnosis_id": "dns_2",
+      "name": "Domain specific DNS configuration may be responsible",
+      "explanation": "Domain specific DNS configuration may be responsible. This is a likely cause based on your reported answer, not a measured network result. DNS translates domain names to IP addresses.",
+      "steps": [
+        "Verify the domain spelling and contact the site operator.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "dns_unknown": {
+      "diagnosis_id": "dns_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    },
+    "dhcp_0": {
+      "diagnosis_id": "dhcp_0",
+      "name": "DHCP lease acquisition may have failed",
+      "explanation": "DHCP lease acquisition may have failed. This is a likely cause based on your reported answer, not a measured network result. DHCP supplies IP configuration automatically.",
+      "steps": [
+        "Reconnect and request an automatic IP address through device network settings.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "dhcp_1": {
+      "diagnosis_id": "dhcp_1",
+      "name": "Manual IP configuration may be responsible",
+      "explanation": "Manual IP configuration may be responsible. This is a likely cause based on your reported answer, not a measured network result. DHCP supplies IP configuration automatically.",
+      "steps": [
+        "Use automatic addressing unless your administrator provided static settings.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "dhcp_2": {
+      "diagnosis_id": "dhcp_2",
+      "name": "Duplicate IP address may be responsible",
+      "explanation": "Duplicate IP address may be responsible. This is a likely cause based on your reported answer, not a measured network result. DHCP supplies IP configuration automatically.",
+      "steps": [
+        "Ask the administrator to assign a unique address or renew the DHCP lease.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "dhcp_unknown": {
+      "diagnosis_id": "dhcp_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    },
+    "gateway_0": {
+      "diagnosis_id": "gateway_0",
+      "name": "Default gateway may be missing",
+      "explanation": "Default gateway may be missing. This is a likely cause based on your reported answer, not a measured network result. A default gateway routes traffic outside the local subnet.",
+      "steps": [
+        "Use automatic configuration or obtain the correct gateway from the administrator.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "gateway_1": {
+      "diagnosis_id": "gateway_1",
+      "name": "Default gateway may be incorrect",
+      "explanation": "Default gateway may be incorrect. This is a likely cause based on your reported answer, not a measured network result. A default gateway routes traffic outside the local subnet.",
+      "steps": [
+        "Apply the administrator supplied gateway value.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "gateway_2": {
+      "diagnosis_id": "gateway_2",
+      "name": "Shared router or upstream issue may be responsible",
+      "explanation": "Shared router or upstream issue may be responsible. This is a likely cause based on your reported answer, not a measured network result. A default gateway routes traffic outside the local subnet.",
+      "steps": [
+        "Ask the administrator to check the router and upstream connection.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "gateway_unknown": {
+      "diagnosis_id": "gateway_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    },
+    "ethernet_0": {
+      "diagnosis_id": "ethernet_0",
+      "name": "Physical Ethernet link may be absent",
+      "explanation": "Physical Ethernet link may be absent. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Reseat the cable and try a known working cable and approved port.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "ethernet_1": {
+      "diagnosis_id": "ethernet_1",
+      "name": "Ethernet adapter may be disabled",
+      "explanation": "Ethernet adapter may be disabled. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Enable the Ethernet adapter in device settings.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "ethernet_2": {
+      "diagnosis_id": "ethernet_2",
+      "name": "Original cable may be faulty",
+      "explanation": "Original cable may be faulty. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Replace the original cable.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "ethernet_unknown": {
+      "diagnosis_id": "ethernet_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    },
+    "latency_0": {
+      "diagnosis_id": "latency_0",
+      "name": "Queueing from bandwidth contention may be responsible",
+      "explanation": "Queueing from bandwidth contention may be responsible. This is a likely cause based on your reported answer, not a measured network result. Queueing and wireless retransmissions can delay packets.",
+      "steps": [
+        "Pause transfers and compare the application response.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "latency_1": {
+      "diagnosis_id": "latency_1",
+      "name": "Wireless interference may be responsible",
+      "explanation": "Wireless interference may be responsible. This is a likely cause based on your reported answer, not a measured network result. Queueing and wireless retransmissions can delay packets.",
+      "steps": [
+        "Use Ethernet or ask the administrator to review wireless interference.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "latency_2": {
+      "diagnosis_id": "latency_2",
+      "name": "Shared path congestion may be responsible",
+      "explanation": "Shared path congestion may be responsible. This is a likely cause based on your reported answer, not a measured network result. Queueing and wireless retransmissions can delay packets.",
+      "steps": [
+        "Record when it happens and ask the provider to investigate.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "latency_unknown": {
+      "diagnosis_id": "latency_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    },
+    "unreachable_0": {
+      "diagnosis_id": "unreachable_0",
+      "name": "Destination specific issue may be responsible",
+      "explanation": "Destination specific issue may be responsible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Verify the address and check the site operator status information.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "unreachable_1": {
+      "diagnosis_id": "unreachable_1",
+      "name": "Proxy configuration may be responsible",
+      "explanation": "Proxy configuration may be responsible. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Review the required proxy configuration with your administrator.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "unreachable_2": {
+      "diagnosis_id": "unreachable_2",
+      "name": "Local connectivity may be absent",
+      "explanation": "Local connectivity may be absent. This is a likely cause based on your reported answer, not a measured network result. Connectivity depends on both the device and its network path.",
+      "steps": [
+        "Restore WiFi or Ethernet connectivity before retrying.",
+        "Retry the affected activity and record whether the issue remains."
+      ],
+      "inconclusive": false
+    },
+    "unreachable_unknown": {
+      "diagnosis_id": "unreachable_unknown",
+      "name": "More information is needed",
+      "explanation": "These answers do not isolate a single cause. No network tests have been run.",
+      "steps": [
+        "Record the exact error and when it occurs.",
+        "Share these observations with your network administrator."
+      ],
+      "inconclusive": true
+    }
+  }
+}

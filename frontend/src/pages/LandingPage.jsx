@@ -163,7 +163,7 @@ export default function LandingPage() {
                 <br />
                 Zain Ul Aabdeen
                 <br />
-                Shuja Ali Kazmi
+                Syed Shujah Ali Kazmi
               </div>
               <div className="text-xs font-mono text-on-surface-variant mt-1">
                 National University of Sciences &amp; Technology (NUST)

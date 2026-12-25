@@ -1,4 +1,5 @@
 {
+  "_comment": "What we tell the user at the end: the likely cause, why, and steps to try. The unknown ones are for when the answers don't point to one cause.",
   "version": "1.0.0",
   "data": {
     "wifi_connection_0": {

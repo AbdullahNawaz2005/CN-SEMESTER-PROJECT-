@@ -1,4 +1,5 @@
 {
+  "_comment": "The 10 problems a user can pick from. Each id matches a tree in trees.json.",
   "version": "1.0.0",
   "data": [
     {

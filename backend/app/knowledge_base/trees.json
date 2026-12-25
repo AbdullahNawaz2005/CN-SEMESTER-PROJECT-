@@ -1,4 +1,5 @@
 {
+  "_comment": "The questions for each problem. Every answer leads to another question or to a diagnosis id. Not sure needs a branch too.",
   "version": "1.0.0",
   "data": {
     "wifi_connection": {

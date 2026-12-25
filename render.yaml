@@ -1,4 +1,5 @@
 services:
+  # Backend: the Python API. One worker only, because the rate limits are kept in its memory.
   - type: web
     name: nethelp-cn-api
     runtime: python
@@ -10,11 +11,14 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.12.10
+      # Render makes this secret for us, so it is never in the code.
       - key: JWT_SECRET
         generateValue: true
+      # Only our own frontend may call the API from a browser.
       - key: CORS_ORIGINS
         value: https://nethelp-cn.onrender.com
 
+  # Frontend: React is built into plain files and served as a static site.
   - type: web
     name: nethelp-cn
     runtime: static
@@ -24,9 +28,11 @@ services:
     envVars:
       - key: NODE_VERSION
         value: "22"
+      # Tells the frontend where the backend is.
       - key: VITE_API_URL
         value: https://nethelp-cn-api.onrender.com/api
     routes:
+      # Every address loads index.html, and React decides which page to show.
       - type: rewrite
         source: /*
         destination: /index.html

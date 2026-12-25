@@ -1,9 +1,11 @@
+// The login token is kept only in memory, so refreshing the page signs the user out.
 let accessToken = null;
 let expiryTimer;
 let user = null;
 const listeners = new Set();
 export const subscribeAuth = (listener) => { listeners.add(listener); return () => listeners.delete(listener); };
 export const getAuthUser = () => user;
+// Saves or clears the login and tells the page to update. Signs out when the token expires.
 export function setAccessToken(token, nextUser = null, expiresIn = 1800) {
   clearTimeout(expiryTimer);
   accessToken = token;
@@ -25,12 +27,15 @@ class ApiError extends Error {
   }
 }
 
+// Every call to the backend goes through this function.
 async function request(endpoint, options = {}) {
   const url = `${API_BASE}${endpoint}`;
   const sentToken = accessToken;
   const config = {
+    // Logged in users send their token. Guests send their guest token. Neither means a new guest.
     headers: { 'Content-Type': 'application/json', ...(accessToken ? { Authorization: `Bearer ${accessToken}` } : sessionStorage.getItem('nethelp.guest') ? { 'X-Guest-Token': sessionStorage.getItem('nethelp.guest') } : {}) },
     credentials: 'omit',
+    // Give up after 15 seconds instead of waiting forever.
     signal: AbortSignal.timeout(15000),
     ...options,
   };
@@ -38,6 +43,7 @@ async function request(endpoint, options = {}) {
   try {
     const response = await fetch(url, config);
     if (!response.ok) {
+      // The login is no longer valid, so sign the user out.
       if (response.status === 401 && sentToken && sentToken === accessToken) {
         setAccessToken(null);
         window.dispatchEvent(new Event('nethelp:expired'));
@@ -52,6 +58,7 @@ async function request(endpoint, options = {}) {
     return options.binary ? await response.blob() : await response.json();
   } catch (error) {
     if (error instanceof ApiError) throw error;
+    // No reply from the server at all, for example when it is off or still waking up.
     throw new ApiError('Unable to connect to the server. Please try again.', 0, null);
   }
 }
@@ -66,12 +73,14 @@ export async function createSession(problemId) {
   const view = await request('/sessions', {
     method: 'POST', body: JSON.stringify({ problem_id: problemId }),
   });
+  // Keep the guest token for this tab, so the guest can open their history.
   if (view.guest_token) sessionStorage.setItem('nethelp.guest', view.guest_token);
   return view;
 }
 
 export const getCurrentQuestion = (sessionId) => request(`/sessions/${sessionId}/current`);
 
+// Sends one answer. The reply is the next question or the diagnosis.
 export const submitAnswer = (sessionId, questionId, optionId) => request(`/sessions/${sessionId}/answers`, {
   method: 'POST',
   body: JSON.stringify({ question_id: questionId, option_id: optionId }),
